@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission Sign-up Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+
+      <h1>Roll number: S2025266120</h1>
+      <h1>Name: Abdullah</h1>
+      <p>Admission sign-up form</p>
+    </header>
+
+    <form id="signupForm" novalidate>
+      <div class="field">
+        <label for="fullName">Full name</label>
+        <div>
+          <input type="text" id="fullName" name="fullName" aria-describedby="fullName-error">
+          <p class="error" id="fullName-error"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="rollNumber">Roll number</label>
+        <div>
+          <input type="text" id="rollNumber" name="rollNumber" aria-describedby="rollNumber-error" inputmode="numeric">
+          <p class="error" id="rollNumber-error"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <div>
+          <input type="email" id="email" name="email" aria-describedby="email-error">
+          <p class="error" id="email-error"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="mobile">Mobile number</label>
+        <div>
+          <input type="tel" id="mobile" name="mobile" aria-describedby="mobile-error" placeholder="03001234567">
+          <p class="error" id="mobile-error"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="dob">Date of birth</label>
+        <div>
+          <input type="date" id="dob" name="dob" aria-describedby="dob-error">
+          <p class="error" id="dob-error"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="course">Course</label>
+        <div>
+          <select id="course" name="course" aria-describedby="course-error">
+            <option value="">Select a course</option>
+            <option>BS Computer Science</option>
+            <option>BS Software Engineering</option>
+            <option>BS Information Technology</option>
+            <option>BS Artificial Intelligence</option>
+          </select>
+          <p class="error" id="course-error"></p>
+        </div>
+      </div>
+      <fieldset class="field" aria-describedby="gender-error">
+        <legend>Gender</legend>
+        <div>
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+          <p class="error" id="gender-error"></p>
+        </div>
+      </fieldset>
+      <fieldset class="field" aria-describedby="interests-error">
+        <legend>Interests</legend>
+        <div>
+          <label><input type="checkbox" name="interests" value="Web Development"> Web Development</label>
+          <label><input type="checkbox" name="interests" value="Databases"> Databases</label>
+          <label><input type="checkbox" name="interests" value="Artificial Intelligence"> Artificial Intelligence</label>
+          <label><input type="checkbox" name="interests" value="Cyber Security"> Cyber Security</label>
+          <p class="error" id="interests-error"></p>
+        </div>
+      </fieldset>
+      <div class="field">
+        <label for="address">Address or statement of purpose</label>
+        <div>
+          <textarea id="address" name="address" rows="4" aria-describedby="address-error"></textarea>
+          <p class="error" id="address-error"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <div>
+          <input type="password" id="password" name="password" aria-describedby="password-error" autocomplete="new-password">
+          <p class="error" id="password-error"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="confirmPassword">Confirm password</label>
+        <div>
+          <input type="password" id="confirmPassword" name="confirmPassword" aria-describedby="confirmPassword-error" autocomplete="new-password">
+          <p class="error" id="confirmPassword-error"></p>
+        </div>
+      </div>
+
+      <div class="terms">
+        <label><input type="checkbox" id="terms" name="terms" aria-describedby="terms-error"> I agree to the terms and conditions</label>
+        <p class="error" id="terms-error"></p>
+      </div>
+
+      <div class="buttons">
+        <button type="submit" id="submitBtn">Submit</button>
+        <button type="reset" id="resetBtn">Reset</button>
+      </div>
+    </form>
+
+    <section id="result" aria-live="polite" hidden>
+      <p id="status"></p>
+      <pre id="response"></pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
